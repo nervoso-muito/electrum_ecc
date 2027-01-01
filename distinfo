@@ -1,0 +1,5 @@
+$NetBSD$
+
+BLAKE2s (electrum-ecc/0.0.6.tar.gz) = 236980e89cf1cd96271e6f54d3afb1e65b96f4eed4621ea8ffa12e4ab7cff9dc
+SHA512 (electrum-ecc/0.0.6.tar.gz) = e88abc27a17638f49f9c07ec242fc7e639d41e22db695e90c7fd76b023aad3dcc3fa2de3699ca6e79d2bca854a17ea89238e6db978d9d05665af4917be962b6f
+Size (electrum-ecc/0.0.6.tar.gz) = 20826 bytes
